@@ -1,11 +1,13 @@
 
 <div align="center">
-
   <img
-    src="assets/wide_futuristic_cyberpunk_github_banner_style_imag.png"
-    alt="Pankaj Shinde - Cybersecurity Analyst | SOC & Threat Analyst"
+    src="./assets/wide_futuristic_cyberpunk_github_banner_style_imag.png"
+    alt="Pankaj Shinde Cybersecurity Portfolio"
     width="100%"
   />
+</div>
+
+
 
   <br/>
 
