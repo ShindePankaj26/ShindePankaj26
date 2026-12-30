@@ -1,15 +1,30 @@
+
 <div align="center">
-  <img src="assets/wide_futuristic_cyberpunk_github_banner_style_imag.png"
-       width="100%"
-       alt="Pankaj Shinde Cybersecurity Portfolio"/>
+
+  <img
+    src="assets/wide_futuristic_cyberpunk_github_banner_style_imag.png"
+    alt="Pankaj Shinde - Cybersecurity Analyst | SOC & Threat Analyst"
+    width="100%"
+  />
+
+  <br/>
+
+  <h1>👨‍💻 PANKAJ SHINDE</h1>
+
+  <h3>Cybersecurity Analyst | SOC & Threat Analyst</h3>
+
+  <p>
+    🛡️ SOC Operations &nbsp;|&nbsp;
+    📊 SIEM Monitoring &nbsp;|&nbsp;
+    🔍 Threat Hunting &nbsp;|&nbsp;
+    ⚡ Incident Response
+  </p>
+
+  <h3>DETECT • INVESTIGATE • RESPOND • SECURE</h3>
+
 </div>
 
-![SOC](https://img.shields.io/badge/SOC-Operations-00E5FF?style=for-the-badge)
-![SIEM](https://img.shields.io/badge/SIEM-Monitoring-A855F7?style=for-the-badge)
-![Threat](https://img.shields.io/badge/Threat-Hunting-39FF88?style=for-the-badge)
-![IR](https://img.shields.io/badge/Incident-Response-FFC857?style=for-the-badge)
-
-</div>
+---
 
 ## 👨‍💻 About Me
 
