@@ -1,8 +1,8 @@
- <div align="center">
-
-<img src="assets/cybersecurity-banner.png" width="100%" alt="Pankaj Shinde Cybersecurity Portfolio"/>
-
-<br/>
+<div align="center">
+  <img src="assets/wide_futuristic_cyberpunk_github_banner_style_imag.png"
+       width="100%"
+       alt="Pankaj Shinde Cybersecurity Portfolio"/>
+</div>
 
 ![SOC](https://img.shields.io/badge/SOC-Operations-00E5FF?style=for-the-badge)
 ![SIEM](https://img.shields.io/badge/SIEM-Monitoring-A855F7?style=for-the-badge)
